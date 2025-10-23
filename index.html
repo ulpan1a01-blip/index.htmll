@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>My Pinterest</title>
+  <style>
+    body{
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+    }
+
+    header{
+      background: white;
+      padding: 10px 20px;
+      box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header.logo{
+      width: 10px;
+      height: 10px;
+      font-weight: 100;
+      font-size: 18px;
+      color: #e60023;
+    }
+    header input{
+      width: 300px;
+      padding: 8px 12px;
+      border: 1px solid#ccc;
+      border-radius: 20px;
+      outline: none;
+    }
+    .grid{
+      display: flex;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 20px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .card{
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0,2s;
+    }
+
+    .card:hover{
+      transform: scale(1.03);
+    }
+
+    .card img{
+      width: 100%;
+      display: block;
+    }
+    .card .info span{
+      font-weight: bold;
+    }
+    @media (max-width: 768px) {
+      header input {
+        width: 180px;
+      }
+      .grid {
+        gap: 10px;
+      }
+    }
+    .grid{
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <img src="Pinterest-logo.png" alt="logo">
+    <input type="text" placeholder="поиск">
+     
+
+    <div class="grid">
+     <div class="card">
+      <img src="https://i.pinimg.com/474x/34/24/30/342430bf3a9f474a04b73914894eb53b.jpg" alt="">
+      <div class="info"><span>Полезные плагины для Figma</span></div>
+     </div>
+  
+
+     <div class="card">
+     <img src="https://i.pinimg.com/736x/8e/aa/5e/8eaa5ea0b87e0821b6e1bc409622f9ee.jpg" alt="">
+     <div class="info"><span><br>Wallpaper Hintergrunbilder </br> </span></div>
+    
+     <div class="card">
+      <img src="https://i.pinimg.com/736x/5f/27/38/5f273814da88bb064be261c744a30dd3.jpg" alt="">
+      <div class="info"><span><br>Инфографика, дизайн карточек товара для маркетплейса, AirPods Max, Apple, наушники, Wildberries, Ozo</br></span></div>
+     </div>
+
+     <div class="card">
+      <img src="https://i.pinimg.com/736x/b3/a9/92/b3a992153f17c4d213a6a75b01a7a869.jpg" alt="">
+      <div class="info"><span><br>ДИСНЕЙ ПЕРСОНАЖ СЕБЯ | ИИ НЕЙРОСЕТЬ SORA</br></span></div>
+     </div>
+
+     <div class="card">
+      <img src="https://i.pinimg.com/1200x/3d/a3/b2/3da3b23b54828d3ffd98b40ac2bd05ee.jpg" alt="">
+      <div class="info"><span><br>Right now it can only create images, soon we'll be able to make live edits.</br></span></div>
+     </div>
+
+     <div class="card">
+      <img src="https://i.pinimg.com/1200x/e8/ee/bb/e8eebbba91f3445067edb2d8c9f57339.jpg" alt="">
+      <div class="info"><span></span></div>
+     </div>
+
+     <div class="card">
+     <img src="https://i.pinimg.com/736x/7d/c5/1e/7dc51ee2b696ff0a4f48cabf99a96577.jpg" alt="">
+     <div class="info"><span><br>PORSCHE 911 GT3 R</br> </span></div>
+    
+     <div class="card">
+      <img src="https://ru.pinterest.com/pin/17029304838573940/" alt="">
+      <div class="info"><span><br></br></span></div>
+     </div>
+
+     <div class="card">
+      <img src="https://i.pinimg.com/1200x/6b/f8/0c/6bf80ce4e08e4c2a83ed72d0520b764f.jpg" alt="">
+      <div class="info"><span><br>ДИСНЕЙ ПЕРСОНАЖ СЕБЯ | ИИ НЕЙРОСЕТЬ SORA</br></span></div>
+     </div>
+
+     <div class="card">
+      <img src="https://i.pinimg.com/1200x/67/3b/aa/673baa034848dcd38894fca64e854aa3.jpg" alt="">
+      <div class="info"><span><br>cloud</br></span></div>
+     </div>
+     </div>
+
+    </div>
+  </div>
+</body>
+</html>
